@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Controls | Reincarnated as a Horse wiki</title>
+<meta name="description" content="Default keyboard, mouse and controller buttons for Reincarnated as a Horse, with directions for changing a binding.">
+<meta name="theme-color" content="#1d3529">
+<meta property="og:title" content="Controls | Reincarnated as a Horse wiki">
+<meta property="og:description" content="Default keyboard, mouse and controller buttons for Reincarnated as a Horse, with directions for changing a binding.">
+<meta property="og:image" content="https://fbal98.github.io/reincarnated-as-a-horse-wiki/assets/share.jpg">
+<script>
+try { document.documentElement.dataset.device = localStorage.getItem("device") === "pad" ? "pad" : "kb"; }
+catch { document.documentElement.dataset.device = "kb"; }
+</script>
+<link rel="icon" href="assets/horse.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/wiki.css">
+<script src="assets/wiki.js" defer></script>
+</head>
+<body class="p-controls">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a class="home" href="index.html"><img src="assets/horse.svg" alt="Wiki home" width="38" height="34"></a>
+<nav aria-label="Sections"><ul><li><a href="mechanics.html">Mechanics</a></li><li><a href="places.html">Places</a></li><li><a href="characters.html">Characters</a></li><li><a href="controls.html" aria-current="page">Controls</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="head">
+<h1>Controls</h1>
+
+</div>
+<fieldset class="device" hidden>
+<legend>Show buttons for</legend>
+<label><input type="radio" name="device" value="kb" checked> Keyboard and mouse</label>
+<label><input type="radio" name="device" value="pad"> Controller</label>
+</fieldset>
+<table class="controls">
+<caption>Riding</caption>
+<thead><tr><th scope="col">Action</th><th scope="col" class="kb">Keyboard and mouse</th><th scope="col" class="pad">Controller</th></tr></thead>
+<tbody>
+<tr><th scope="row">Move and steer</th><td class="kb"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td class="pad"><kbd class="btn">Left stick</kbd></td></tr>
+<tr><th scope="row">Walk</th><td class="kb"><span class="how">hold</span> <kbd>Ctrl</kbd></td><td class="pad"><kbd class="btn">Left stick</kbd> <span class="how">partway</span></td></tr>
+<tr><th scope="row">Gallop</th><td class="kb"><span class="how">hold</span> <kbd>Shift</kbd></td><td class="pad"><span class="how">hold</span> <kbd class="btn">RT</kbd></td></tr>
+<tr><th scope="row">Choose a gait</th><td class="kb"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></td><td class="pad"><kbd class="btn">D-pad up/down</kbd></td></tr>
+<tr><th scope="row">Jump</th><td class="kb"><kbd>Space</kbd> <span class="how">hold for higher</span></td><td class="pad"><kbd class="btn">A</kbd> <span class="how">hold for higher</span></td></tr>
+<tr><th scope="row">Spin jump</th><td class="kb"><kbd>Space</kbd> <span class="how">twice</span></td><td class="pad"><kbd class="btn">A</kbd> <span class="how">twice</span></td></tr>
+</tbody>
+</table>
+<table class="controls">
+<caption>Mouth and hooves</caption>
+<thead><tr><th scope="col">Action</th><th scope="col" class="kb">Keyboard and mouse</th><th scope="col" class="pad">Controller</th></tr></thead>
+<tbody>
+<tr><th scope="row">Interact</th><td class="kb"><kbd>E</kbd></td><td class="pad"><kbd class="btn">X</kbd></td></tr>
+<tr><th scope="row">Throw what you hold</th><td class="kb"><span class="how">hold</span> <kbd>E</kbd> <span class="how">then let go</span></td><td class="pad"><span class="how">hold</span> <kbd class="btn">X</kbd> <span class="how">then let go</span></td></tr>
+<tr><th scope="row">Let go or break free</th><td class="kb"><kbd>X</kbd></td><td class="pad"><kbd class="btn">B</kbd></td></tr>
+<tr><th scope="row">Kick</th><td class="kb"><kbd>Right click</kbd></td><td class="pad"><kbd class="btn">Y</kbd></td></tr>
+<tr><th scope="row">Fall over or stand up</th><td class="kb"><kbd>F</kbd></td><td class="pad"><kbd class="btn">RB</kbd></td></tr>
+<tr><th scope="row">Repeat the last pose</th><td class="kb"><span class="how">tap</span> <kbd>V</kbd></td><td class="pad"><span class="how">tap</span> <kbd class="btn">D-pad right</kbd></td></tr>
+<tr><th scope="row">Choose a pose</th><td class="kb"><span class="how">hold</span> <kbd>V</kbd></td><td class="pad"><span class="how">hold</span> <kbd class="btn">D-pad right</kbd></td></tr>
+<tr><th scope="row">Move to clear ground</th><td class="kb"><span class="how">hold</span> <kbd>R</kbd></td><td class="pad"><span class="path">Pause menu</span></td></tr>
+</tbody>
+</table>
+<table class="controls">
+<caption>Camera</caption>
+<thead><tr><th scope="col">Action</th><th scope="col" class="kb">Keyboard and mouse</th><th scope="col" class="pad">Controller</th></tr></thead>
+<tbody>
+<tr><th scope="row">Look</th><td class="kb"><kbd>Mouse</kbd></td><td class="pad"><kbd class="btn">Right stick</kbd></td></tr>
+<tr><th scope="row">Look around</th><td class="kb"><span class="how">hold</span> <kbd>Middle click</kbd> <span class="how">or</span> <kbd>Alt</kbd></td><td class="pad"><span class="how">hold</span> <kbd class="btn">LT</kbd></td></tr>
+<tr><th scope="row">Look straight ahead</th><td class="kb"><span class="how">tap</span> <kbd>Middle click</kbd></td><td class="pad"><span class="how">tap</span> <kbd class="btn">LT</kbd></td></tr>
+<tr><th scope="row">Look behind</th><td class="kb"><span class="how">hold</span> <kbd>G</kbd></td><td class="pad"><span class="how">hold</span> <kbd class="btn">Right stick in</kbd></td></tr>
+<tr><th scope="row">Zoom</th><td class="kb"><kbd>Wheel</kbd></td><td class="pad"><kbd class="btn">LT</kbd> <span class="how">+</span> <kbd class="btn">D-pad up/down</kbd></td></tr>
+<tr><th scope="row">Change view</th><td class="kb"><kbd>F5</kbd></td><td class="pad"><kbd class="btn">LT</kbd> <span class="how">+</span> <kbd class="btn">Right stick in</kbd></td></tr>
+<tr><th scope="row">Instant replay</th><td class="kb"><kbd>Z</kbd></td><td class="pad"><kbd class="btn">LT</kbd> <span class="how">+</span> <kbd class="btn">D-pad right</kbd></td></tr>
+<tr><th scope="row">Photo mode</th><td class="kb"><kbd>F2</kbd></td><td class="pad"><span class="path">Pause menu</span></td></tr>
+</tbody>
+</table>
+<table class="controls">
+<caption>Friends</caption>
+<thead><tr><th scope="col">Action</th><th scope="col" class="kb">Keyboard and mouse</th><th scope="col" class="pad">Controller</th></tr></thead>
+<tbody>
+<tr><th scope="row">Neigh</th><td class="kb"><kbd>C</kbd> <span class="how">hold to carry further</span></td><td class="pad"><kbd class="btn">LB</kbd> <span class="how">hold to carry further</span></td></tr>
+<tr><th scope="row">Signals</th><td class="kb"><span class="how">hold</span> <kbd>Q</kbd></td><td class="pad"><span class="how">hold</span> <kbd class="btn">D-pad left</kbd></td></tr>
+<tr><th scope="row">Players</th><td class="kb"><kbd>Tab</kbd></td><td class="pad"><span class="path">Pause menu</span></td></tr>
+<tr><th scope="row">Invite friends</th><td class="kb"><kbd>P</kbd></td><td class="pad"><span class="path">Pause menu</span></td></tr>
+<tr><th scope="row">Text chat</th><td class="kb"><kbd>T</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+<tr><th scope="row">Push to talk</th><td class="kb"><span class="how">hold</span> <kbd>Y</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+</tbody>
+</table>
+<table class="controls">
+<caption>Map, bag and outfit</caption>
+<thead><tr><th scope="col">Action</th><th scope="col" class="kb">Keyboard and mouse</th><th scope="col" class="pad">Controller</th></tr></thead>
+<tbody>
+<tr><th scope="row">Map</th><td class="kb"><kbd>M</kbd></td><td class="pad"><kbd class="btn">View</kbd></td></tr>
+<tr><th scope="row">Inventory</th><td class="kb"><kbd>I</kbd></td><td class="pad"><span class="path">Pause menu</span></td></tr>
+<tr><th scope="row">Hat</th><td class="kb"><kbd>H</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+<tr><th scope="row">Eyewear</th><td class="kb"><kbd>J</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+<tr><th scope="row">Neckwear</th><td class="kb"><kbd>K</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+<tr><th scope="row">Travel gear</th><td class="kb"><kbd>L</kbd></td><td class="pad"><span class="path">Not set</span></td></tr>
+<tr><th scope="row">Controls page</th><td class="kb"><kbd>F1</kbd></td><td class="pad"><kbd class="btn">Left stick in</kbd></td></tr>
+<tr><th scope="row">Pause menu</th><td class="kb"><kbd>Esc</kbd></td><td class="pad"><kbd class="btn">Menu</kbd></td></tr>
+</tbody>
+</table>
+<div class="after">
+<p>Choose a new button in Settings&nbsp;&gt; Key Bindings. If another action already uses it, the two actions swap buttons.</p>
+<p>This page uses Xbox button names. The game shows the symbols for your controller.</p>
+</div>
+
+</main>
+<footer>
+<p>These are the default buttons. You can change them in Settings.</p>
+</footer>
+</body>
+</html>

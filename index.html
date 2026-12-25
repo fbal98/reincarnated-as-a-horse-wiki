@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reincarnated as a Horse wiki</title>
+<meta name="description" content="Search the Reincarnated as a Horse wiki for controls and mechanics, or find a place or character by name.">
+<meta name="theme-color" content="#1d3529">
+<meta property="og:title" content="Reincarnated as a Horse wiki">
+<meta property="og:description" content="Search the Reincarnated as a Horse wiki for controls and mechanics, or find a place or character by name.">
+<meta property="og:image" content="https://fbal98.github.io/reincarnated-as-a-horse-wiki/assets/share.jpg">
+<script>
+try { document.documentElement.dataset.device = localStorage.getItem("device") === "pad" ? "pad" : "kb"; }
+catch { document.documentElement.dataset.device = "kb"; }
+</script>
+<link rel="icon" href="assets/horse.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/wiki.css">
+<script src="assets/wiki.js" defer></script>
+</head>
+<body class="p-index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a class="home" href="index.html" aria-current="page"><img src="assets/horse.svg" alt="Wiki home" width="38" height="34"></a>
+<nav aria-label="Sections"><ul><li><a href="mechanics.html">Mechanics</a></li><li><a href="places.html">Places</a></li><li><a href="characters.html">Characters</a></li><li><a href="controls.html">Controls</a></li></ul></nav>
+</header>
+<main id="main">
+<section class="mast">
+<picture><source media="(min-width: 700px)" srcset="assets/ride-wide.webp" width="1600" height="620"><img src="assets/ride.webp" alt="A low-poly brown bay horse in a coral and navy striped blanket, seen from behind and to one side. Low sun lights the tall grass by the farm fence." width="900" height="620" fetchpriority="high"></picture>
+<div class="title">
+<h1>Reincarnated as a Horse</h1>
+<p>A field guide for horses who can read</p>
+</div>
+</section>
+<search class="find" id="find">
+<label for="q">Find a mechanic, place or character</label>
+<input id="q" type="search" name="q" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="spin jump">
+<p id="found" role="status"></p>
+</search>
+<fieldset class="device" hidden>
+<legend>Show buttons for</legend>
+<label><input type="radio" name="device" value="kb" checked> Keyboard and mouse</label>
+<label><input type="radio" name="device" value="pad"> Controller</label>
+</fieldset>
+<div class="index">
+<section aria-labelledby="i-mechanics">
+<h2 id="i-mechanics"><a href="mechanics.html">Mechanics</a></h2>
+<h3>Riding</h3>
+<ul class="rows">
+<li data-find="walk trot canter gallop speed gait sprint run slow fast move steer back up"><a href="mechanics.html#pace"><span class="name">Pace</span></a><span class="keys"><span class="kb"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></span><span class="pad"><kbd class="btn">D-pad up/down</kbd></span></span></li>
+<li data-find="hop leap higher height fence"><a href="mechanics.html#jump"><span class="name">Jump</span></a><span class="keys"><span class="kb"><kbd>Space</kbd></span><span class="pad"><kbd class="btn">A</kbd></span></span></li>
+<li data-find="double jump high boost trick"><a href="mechanics.html#spin-jump"><span class="name">Spin jump</span></a><span class="keys"><span class="kb"><kbd>Space</kbd> <span class="how">twice</span></span><span class="pad"><kbd class="btn">A</kbd> <span class="how">twice</span></span></span></li>
+<li data-find="look behind zoom view first person recentre free look eyes"><a href="mechanics.html#camera"><span class="name">Camera</span></a><span class="keys"><span class="kb"><kbd>Mouse</kbd></span><span class="pad"><kbd class="btn">Right stick</kbd></span></span></li>
+<li data-find="swim wade river lake deep ford drown"><a href="mechanics.html#water"><span class="name">Water</span></a></li>
+<li data-find="trip stumble fall ice slippery cliff edge wall rock log snow"><a href="mechanics.html#rough-ground"><span class="name">Rough ground</span></a></li>
+</ul>
+<h3>Mouth and hooves</h3>
+<ul class="rows">
+<li data-find="bite eat grab use pick up take prompt glow"><a href="mechanics.html#interact"><span class="name">Interact</span></a><span class="keys"><span class="kb"><kbd>E</kbd></span><span class="pad"><kbd class="btn">X</kbd></span></span></li>
+<li data-find="drop hold catch let go release pass bale apple cart"><a href="mechanics.html#carry"><span class="name">Carry and throw</span></a><span class="keys"><span class="kb"><span class="how">hold</span> <kbd>E</kbd></span><span class="pad"><span class="how">hold</span> <kbd class="btn">X</kbd></span></span></li>
+<li data-find="hit attack hooves back legs break launch"><a href="mechanics.html#kick"><span class="name">Kick</span></a><span class="keys"><span class="kb"><kbd>Right click</kbd></span><span class="pad"><kbd class="btn">Y</kbd></span></span></li>
+<li data-find="flop faint lie down stand up get up ragdoll"><a href="mechanics.html#fall-over"><span class="name">Fall over</span></a><span class="keys"><span class="kb"><kbd>F</kbd></span><span class="pad"><kbd class="btn">RB</kbd></span></span></li>
+<li data-find="tow pull tail brace kick sky carry friend help"><a href="mechanics.html#drag"><span class="name">Drag or launch a friend</span></a></li>
+<li data-find="emote sit roll wheel ear tongue faint stand skid"><a href="mechanics.html#poses"><span class="name">Poses</span></a><span class="keys"><span class="kb"><span class="how">hold</span> <kbd>V</kbd></span><span class="pad"><span class="how">hold</span> <kbd class="btn">D-pad right</kbd></span></span></li>
+</ul>
+<h3>With friends</h3>
+<ul class="rows">
+<li data-find="call shout voice whinny sound"><a href="mechanics.html#neigh"><span class="name">Neigh</span></a><span class="keys"><span class="kb"><kbd>C</kbd></span><span class="pad"><kbd class="btn">LB</kbd></span></span></li>
+<li data-find="ping message wheel meet here follow me lets race wait back to the farm food need help thanks"><a href="mechanics.html#signals"><span class="name">Signals</span></a><span class="keys"><span class="kb"><span class="how">hold</span> <kbd>Q</kbd></span><span class="pad"><span class="how">hold</span> <kbd class="btn">D-pad left</kbd></span></span></li>
+<li data-find="talk microphone mic mute proximity push to talk type"><a href="mechanics.html#talk"><span class="name">Text chat and voice</span></a><span class="keys"><span class="kb"><kbd>T</kbd></span><span class="pad"><span class="path">Not set</span></span></span></li>
+<li data-find="teleport go to player visitors lost list distance"><a href="mechanics.html#find-friends"><span class="name">Find a friend</span></a><span class="keys"><span class="kb"><kbd>Tab</kbd></span><span class="pad"><span class="path">Pause menu</span></span></span></li>
+</ul>
+<h3>Map and memories</h3>
+<ul class="rows">
+<li data-find="minimap waypoint marker north zoom"><a href="mechanics.html#map"><span class="name">Map and pins</span></a><span class="keys"><span class="kb"><kbd>M</kbd></span><span class="pad"><kbd class="btn">View</kbd></span></span></li>
+<li data-find="picture screenshot camera group selfie"><a href="mechanics.html#photo"><span class="name">Photo mode</span></a><span class="keys"><span class="kb"><kbd>F2</kbd></span><span class="pad"><span class="path">Pause menu</span></span></span></li>
+<li data-find="clip record video last 30 seconds save watch slow motion"><a href="mechanics.html#replay"><span class="name">Replay</span></a><span class="keys"><span class="kb"><kbd>Z</kbd></span><span class="pad"><kbd class="btn">LT</kbd> <span class="how">+</span> <kbd class="btn">D-pad right</kbd></span></span></li>
+<li data-find="trophies list progress goals gravity herd haul"><a href="mechanics.html#achievements"><span class="name">Achievements</span></a><span class="keys"><span class="kb"><span class="path">Pause menu</span></span><span class="pad"><span class="path">Pause menu</span></span></span></li>
+</ul>
+<h3>When it goes wrong</h3>
+<ul class="rows">
+<li data-find="stuck trapped rescue home return farm clear ground"><a href="mechanics.html#stuck"><span class="name">Get unstuck</span></a><span class="keys"><span class="kb"><span class="how">hold</span> <kbd>R</kbd></span><span class="pad"><span class="path">Pause menu</span></span></span></li>
+<li data-find="repair fix broken fence vote tidy cart"><a href="mechanics.html#reset-farm"><span class="name">Reset the farm</span></a><span class="keys"><span class="kb"><span class="path">Pause menu</span></span><span class="pad"><span class="path">Pause menu</span></span></span></li>
+<li data-find="hp damage stamina hud die death"><a href="mechanics.html#health"><span class="name">Health and pace bars</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="i-places">
+<h2 id="i-places"><a href="places.html">Places</a></h2>
+<h3>West</h3>
+<ul class="rows">
+<li data-find="george barn cart workshop hill seesaw sofa crates hen coop home"><a href="places.html#farm"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#house"/></svg><span class="name">The farm</span><span class="gist">West end of Farm lane</span></a></li>
+<li data-find="jump poppies cornflowers flags spin fence course"><a href="places.html#pole-fences"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">The pole fences</span><span class="gist">South of the cart</span></a></li>
+<li data-find="music band bells loop boards drum"><a href="places.html#stomp-deck"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">The stomp deck</span><span class="gist">Boards south of the seesaw</span></a></li>
+<li data-find="meadow road shaggy horse"><a href="places.html#farm-lane"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">Farm lane</span><span class="gist">Through the meadow to Pine Valley</span></a></li>
+</ul>
+<h3>Pine Valley</h3>
+<ul class="rows">
+<li data-find="bridge north wooden"><a href="places.html#high-crossing"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#bridge"/></svg><span class="name">High crossing</span><span class="gist">Wooden bridge in the north</span></a></li>
+<li data-find="cream mill trail"><a href="places.html#windmill"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#windmill"/></svg><span class="name">Windmill</span><span class="gist">Cream mill by the valley trail</span></a></li>
+<li data-find="palms dates tray carpet sluice water wheel eat"><a href="places.html#date-grove"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#palm"/></svg><span class="name">Date grove</span><span class="gist">Palms at the trail’s east end</span></a></li>
+<li data-find="masjid village fort courtyard lookout pool gravel canyon"><a href="places.html#wadi"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">The wadi</span><span class="gist">South opening behind the date grove</span></a></li>
+</ul>
+<h3>Beyond the east gate</h3>
+<ul class="rows">
+<li data-find="loop start sign"><a href="places.html#east-gate"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#gate"/></svg><span class="name">East gate</span><span class="gist">Loop at the valley’s east end</span></a></li>
+<li data-find="race arch arches lamps best time start"><a href="places.html#pines"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">The pines</span><span class="gist">The two race arches</span></a></li>
+<li data-find="knoll yellow meet"><a href="places.html#golden-tree"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#golden-tree"/></svg><span class="name">Golden tree</span><span class="gist">Far end of the loop</span></a></li>
+<li data-find="beach sea tide cliffs headland coast"><a href="places.html#tidal-shore"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#shore"/></svg><span class="name">The shore</span><span class="gist">Just past the golden tree</span></a></li>
+<li data-find="ford bridge planks mend broken out"><a href="places.html#east-river"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#ford"/></svg><span class="name">East river</span><span class="gist">Ford and breakable bridge</span></a></li>
+<li data-find="snow ice toboggan overlook mountain top cold"><a href="places.html#alpine-pass"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#pass"/></svg><span class="name">Alpine pass</span><span class="gist">Between river and red mill</span></a></li>
+<li data-find="bell trough well stable stall dinner yard"><a href="places.html#red-mill"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#red-mill"/></svg><span class="name">Red mill</span><span class="gist">Stalls on the way home</span></a></li>
+</ul>
+<h3>Further out</h3>
+<ul class="rows">
+<li data-find="landmarks signpost discover planet explore tower"><a href="places.html#open-country"><svg aria-hidden="true" class="ico"><use href="assets/icons.svg#gem"/></svg><span class="name">Open country</span><span class="gist">Landmarks and who found them first</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="i-characters">
+<h2 id="i-characters"><a href="characters.html">Characters</a></h2>
+<ul class="rows">
+<li data-find="naqeeb customize coat mane name outfit hat past life wardrobe"><a href="characters.html#your-horse"><span class="name">Your horse</span><span class="gist">Naqeeb, the brown bay</span></a></li>
+<li data-find="farmer hat lunch chores mend toolbox"><a href="characters.html#george"><span class="name">George</span><span class="gist">Farmer in a straw hat</span></a></li>
+<li data-find="phone texting passerby sandals trail"><a href="characters.html#tourist"><span class="name">The tourist</span><span class="gist">Texting in socks and sandals</span></a></li>
+<li data-find="golden flower crown question meadow"><a href="characters.html#shaggy-horse"><span class="name">The shaggy horse</span><span class="gist">Golden horse with a flower crown</span></a></li>
+<li data-find="birds hares butterflies wildlife rabbit"><a href="characters.html#meadow-animals"><span class="name">Meadow animals</span><span class="gist">Birds, hares and butterflies</span></a></li>
+<li data-find="notes remarks prompt stamp hints voice"><a href="characters.html#rebirth-office"><span class="name">The Rebirth Office</span><span class="gist">Notes under prompts and achievement stamps</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="i-controls">
+<h2 id="i-controls"><a href="controls.html">Controls</a></h2>
+<ul class="rows">
+<li data-find="inventory bag invite players rebind keys bindings settings hat eyewear neckwear gear f1 pause menu xbox"><a href="controls.html"><span class="name">Every button</span><span class="gist">Keyboard, mouse and controller</span></a></li>
+</ul>
+</section>
+</div>
+<p class="nothing" id="nothing" hidden>Nothing matched. Try a shorter word. <button type="button" id="clear">Clear the search</button></p>
+
+</main>
+<footer>
+<p>These are the default buttons. You can change them in Settings.</p>
+</footer>
+</body>
+</html>
